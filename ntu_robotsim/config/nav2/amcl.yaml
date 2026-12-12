@@ -3,8 +3,8 @@ amcl:
     use_sim_time: True
 
     # Particle filter parameters
-    min_particles: 2000
-    max_particles: 5000
+    min_particles: 500
+    max_particles: 2000
 
     # Odometry model parameters (for differential drive)
     odom_model_type: "diff"
